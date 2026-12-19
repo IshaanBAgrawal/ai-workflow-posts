@@ -1,0 +1,107 @@
+{
+ "built": "2026-12-20T01:57+05:30",
+ "how": "prompts/duet-cp-review.md",
+ "pending_total": 12,
+ "problems": [
+  {
+   "problem": "cf:2292B",
+   "name": "Grapefruit Juice",
+   "url": "https://codeforces.com/contest/2292/problem/B",
+   "rating": null,
+   "notion_page_id": "438f956e-253d-8157-999c-f530cc7ffc95",
+   "sig": "472618",
+   "tries": [
+    {
+     "try": 1,
+     "verdict": "Wrong answer",
+     "failed_on_test": 2,
+     "ms": 31,
+     "kb": 1000,
+     "language": "C++23 (GCC 14-64, msys2)",
+     "when": "27 Nov 2026 20:35 IST",
+     "code": "#include <bits/stdc++.h>\nusing namespace std;\nusing ll = long long;\n\nvoid solve() {\n    int n, k, p;\n    cin >> n >> k >> p;\n    vector<ll> a(n);\n    for (auto &x : a) cin >> x;\n    sort(a.begin(), a.end());\n    int juice_berry = 0;\n    while (juice_berry <= n-1){\n        if (a[juice_berry] > p) break;\n        juice_berry ++;\n    }\n    int glasses = juice_berry / k;\n    ll sum = glasses * p;\n    for (int i = glasses * k; i<n; i++) sum += a[i];\n    cout << sum << endl;\n\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    int t = 1;\n    cin >> t;          // delete this line if the problem has one test\n    while (t--) solve();\n}"
+    },
+    {
+     "try": 2,
+     "verdict": "Wrong answer",
+     "failed_on_test": 2,
+     "ms": 78,
+     "kb": 0,
+     "language": "C++23 (GCC 14-64, msys2)",
+     "when": "27 Nov 2026 20:47 IST",
+     "code": "#include <bits/stdc++.h>\nusing namespace std;\nusing ll = long long;\n\nvoid solve() {\n    int n, k, p;\n    cin >> n >> k >> p;\n    vector<ll> a(n);\n    for (auto &x : a) cin >> x;\n    sort(a.begin(), a.end());\n    int juice_berry = 0;\n    ll glass_value = 0;\n    while (juice_berry <= n-1){\n        if (juice_berry % k == 0){\n            if (glass_value > p) {\n                juice_berry -= k;\n                break;\n            }\n            glass_value = a[juice_berry % k];\n        } else{\n            glass_value += a[juice_berry];\n        }\n        juice_berry ++;\n    }\n    if (glass_value > p && juice_berry == n && juice_berry %n == 0) {\n        juice_berry -= k;\n    }\n    int glasses = juice_berry / k;\n    ll sum = glasses * p;\n    for (int i = glasses * k; i<n; i++) sum += a[i];\n    cout << sum << endl;\n\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    int t = 1;\n    cin >> t;          // delete this line if the problem has one test\n    while (t--) solve();\n}"
+    },
+    {
+     "try": 3,
+     "verdict": "Accepted",
+     "failed_on_test": null,
+     "ms": 78,
+     "kb": 1600,
+     "language": "C++23 (GCC 14-64, msys2)",
+     "when": "27 Nov 2026 21:06 IST",
+     "code": "#include <bits/stdc++.h>\nusing namespace std;\nusing ll = long long;\n\nvoid solve() {\n    int n, k, p;\n    cin >> n >> k >> p;\n    vector<ll> a(n);\n    ll sum = 0;\n    for (auto &x : a){\n        cin >> x;\n        sum += x;\n    }\n    sort(a.begin(), a.end());\n    // int juice_berry = 0;\n    // ll glass_value = 0;\n    // while (juice_berry <= n-1){\n    //     if (juice_berry % k == 0){\n    //         if (glass_value > p) {\n    //             juice_berry -= k;\n    //             break;\n    //         }\n    //         glass_value = a[juice_berry % k];\n    //     } else{\n    //         glass_value += a[juice_berry];\n    //     }\n    //     juice_berry ++;\n    // }\n    // if (glass_value > p && juice_berry == n && juice_berry %n == 0) {\n    //     juice_berry -= k;\n    // }\n    // int glasses = juice_berry / k;\n    // ll sum = glasses * p;\n    // for (int i = glasses * k; i<n; i++) sum += a[i];\n    // cout << sum << endl;\n    ll prev_sum = sum;\n    int i=0;\n    // cout << sum << \" \" << prev_sum << \" \" << i << endl;\n    for (i=0; i<n; i++){\n        if (i%k == 0 && i != 0){\n            sum += p;\n            prev_sum = max(sum, prev_sum);\n        }\n        // cout << sum << \" \" << prev_sum << \" \" << i << endl;\n        sum -= a[i];\n    }\n    // cout << sum << \" \" << prev_sum << \" \" << i << endl;\n    if (i%k == 0){\n        sum += p;\n        prev_sum = max(sum, prev_sum);\n    }\n    // cout << sum << \" \" << prev_sum << \" \" << i << endl;\n    cout << max(sum, prev_sum) << endl;\n\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    int t = 1;\n    cin >> t;          // delete this line if the problem has one test\n    while (t--) solve();\n}"
+    }
+   ]
+  },
+  {
+   "problem": "cf:2292A",
+   "name": "Picnic for Two",
+   "url": "https://codeforces.com/contest/2292/problem/A",
+   "rating": null,
+   "notion_page_id": "438f956e-253d-8127-b57b-d0cd0f3b052e",
+   "sig": "9b9de7",
+   "tries": [
+    {
+     "try": 1,
+     "verdict": "Accepted",
+     "failed_on_test": null,
+     "ms": 31,
+     "kb": 0,
+     "language": "C++23 (GCC 14-64, msys2)",
+     "when": "27 Nov 2026 20:17 IST",
+     "code": "#include <bits/stdc++.h>\nusing namespace std;\nusing ll = long long;\n\nvoid solve() {\n    int l, a, b;\n    cin >> l >> a >> b;\n    int sa[l] = {0}, bb[l] = {0};\n    int i = 0;\n    \n    while(sa[i%l] == 0){\n        sa[i%l] = 1;\n        i += a;\n    }\n\n    int j = 0;\n    while(bb[j%l] == 0){\n        bb[j%l] = 1;\n        j += b;\n    }\n\n    int ideal = 0;\n    for (int i=0; i<l; i++){\n        if (sa[i] == 1 && bb[i] == 1) ideal++;\n    }\n    cout << ideal << endl;\n\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    int t = 1;\n    cin >> t;          // delete this line if the problem has one test\n    while (t--) solve();\n}"
+    }
+   ]
+  },
+  {
+   "problem": "cf:2280B",
+   "name": "Secret String Patterns",
+   "url": "https://codeforces.com/contest/2280/problem/B",
+   "rating": 1000,
+   "notion_page_id": "438f956e-253d-8100-8ce2-c2394592e3bd",
+   "sig": "a0f3a6",
+   "tries": [
+    {
+     "try": 1,
+     "verdict": "Accepted",
+     "failed_on_test": null,
+     "ms": 62,
+     "kb": 0,
+     "language": "C++23 (GCC 14-64, msys2)",
+     "when": "7 Nov 2026 21:06 IST",
+     "code": "#include <bits/stdc++.h>\nusing namespace std;\nusing ll = long long;\n\nvoid solve() {\n    int n;\n    cin >> n;\n    cout << \"? \" << 1 << \" \" << n/2 << endl; \n    cout.flush();\n    int ans1;\n    cin >> ans1;\n    cout << \"? \" << n/2+1 << \" \" << n << endl; \n    cout.flush();\n    int ans2;\n    cin >> ans2;\n    if (ans1 > 0 && ans1 < n/2 && ans2>0 && ans2<(n-n/2)) {cout << \"! YES\" << endl; \n    cout.flush();}\n    else if (ans1 == 0 && ans2 == n-n/2) {cout << \"! YES\" << endl; \n    cout.flush();}\n    else if ((ans1 == 0 && ans2==0) || (ans1 == n/2 && ans2 == 0) || (ans1 == n/2 && ans2 == n-n/2)) {cout << \"! NO\" << endl; \n    cout.flush();}\n    else if (ans1 == 0) {cout << \"! YES\" << endl; \n    cout.flush();}\n    else if (ans2 == n-n/2) {cout << \"! YES\" << endl; \n    cout.flush();}\n    else if (ans2 == 0) {\n        cout << \"? \" << 1 << \" \" << ans1 << endl; \n        cout.flush();\n        int ans3;\n        cin >> ans3;\n        if (ans3 == ans1){\n            cout << \"! NO\" << endl; \n            cout.flush();\n        } else {\n            cout << \"! YES\" << endl; \n            cout.flush();\n        }\n    } else if (ans1 == n/2){\n        cout << \"? \" << n/2+1 << \" \" << n/2+ans2 << endl; \n        cout.flush();\n        int ans3;\n        cin >> ans3;\n        if (ans3 == ans2) {cout << \"! NO\" << endl; \n        cout.flush();}\n        else {cout << \"! YES\" << endl; \n        cout.flush();}\n    }\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    int t = 1;\n    cin >> t;          // delete this line if the problem has one test\n    while (t--) solve();\n}"
+    }
+   ]
+  },
+  {
+   "problem": "cf:2280A",
+   "name": "Are They the Same?",
+   "url": "https://codeforces.com/contest/2280/problem/A",
+   "rating": 1000,
+   "notion_page_id": "438f956e-253d-81ab-a207-dcea658f221c",
+   "sig": "e5391d",
+   "tries": [
+    {
+     "try": 1,
+     "verdict": "Accepted",
+     "failed_on_test": null,
+     "ms": 46,
+     "kb": 100,
+     "language": "C++23 (GCC 14-64, msys2)",
+     "when": "7 Nov 2026 20:15 IST",
+     "code": "#include <bits/stdc++.h>\nusing namespace std;\nusing ll = long long;\n\nvoid solve() {\n    int n, k;\n    cin >> n >> k;\n    vector<ll> a(n), b(n);\n    int odd_a = 0, odd_b = 0;\n    for (auto &x : a){\n        cin >> x;\n        odd_a = x%2 == 0? odd_a : odd_a+1;\n    }\n    for (auto &x:b){\n        cin >> x;\n        odd_b = x%2 == 0? odd_b : odd_b+1;\n    }\n    if (odd_a == odd_b){\n        cout << \"YES\" << endl;\n    } else if (k%2 == 0 && odd_a >= odd_b){\n        cout << \"YES\" << endl;\n    } else if (k%2 != 0 && odd_a <= odd_b){\n        cout << \"YES\" << endl;\n    } else{\n        cout << \"NO\" << endl;\n    }\n\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    int t = 1;\n    cin >> t;          // delete this line if the problem has one test\n    while (t--) solve();\n}"
+    }
+   ]
+  }
+ ]
+}
