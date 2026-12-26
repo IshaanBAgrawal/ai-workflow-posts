@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-26",
+ "run": "07:30",
+ "text": "**Codeforces:** 928 (+149 in Codeforces Round 1143 (Div. 3), rank 4667) · max 1035 · newbie\nBoosts finished: every point now is real.\nLast 24 h: 8 submissions, 5 problems accepted.\n\n**Rounds in the next 7 days**\n• Sat 26 Dec 20:05 (2h00): Codeforces Round 1144 (Div. 2) ← you enter\n• Tue 29 Dec 20:05 (3h00): Good Bye 2026\n\n---\n\n**Your Codeforces rating**, last 12 rounds: █▆█▆▇▇▆▅▅▂▁▅ (high 1020, now 928) · [open the picture](https://raw.githubusercontent.com/IshaanBAgrawal/ai-workflow-posts/main/outbox/2026-12-26/rating.png)\n\n---\n\n**AI news: lesson of the day**\n\n**Let templates and automation do the repeated work**\n• List the steps you repeat in every project (folder setup, tests, release).\n• Turn the setup into a template, or use an existing one, so you never type it again.\n• Put the checks and release steps into a GitHub Actions workflow that runs on every push.\n• Use Claude Code only for the new part of the project, in small changes you can read in one sitting.\n• After each change, explain it back in your own words before moving on.\n*Why it matters to you:* Spending AI effort only on the new part keeps changes small and readable, which fits your 80% AI / 20% you rule and saves usage limit.\n*Try this today (5 min):* Pick one small project, list its repeated setup steps on paper, then ask Claude Code to turn just one of them into a GitHub Actions workflow and read the file it writes line by line.\n\n---\n\n**Where the work goes** · [open the picture](https://raw.githubusercontent.com/IshaanBAgrawal/ai-workflow-posts/main/outbox/2026-12-26/news-pic-1.png)",
+ "files": [
+  "outbox/2026-12-26/rating.png",
+  "outbox/2026-12-26/rating.svg",
+  "outbox/2026-12-26/news-pic-1.png",
+  "outbox/2026-12-26/news-pic-1.svg"
+ ]
+}

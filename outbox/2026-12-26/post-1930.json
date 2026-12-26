@@ -1,0 +1,6 @@
+{
+ "date": "2026-12-26",
+ "run": "19:30",
+ "text": "**AI news 2/2**\n\n**Christmas demo: Claude (Opus 5.6) builds an animated pelican brass band**\n• Simon Willison had Claude (Opus 5.6) create an animated scene of a pelican brass band playing classic Christmas carols.\n• The audience is harbor seals with lollipops, and a diva pelican is hidden in a gift box at the back.\n• The page does not show the prompt, so treat it as a demo of what the model can produce, not a recipe.\n*Why it matters to you:* It is a quick example of the kind of one-shot visual demo you could generate for a hackathon presentation, so try describing a scene in a single clear prompt yourself.\n*Use it today:* Ask Claude for a small animated scene or visual for a project you are building, and read the code it writes before using it.\nSource: https://simonwillison.net/2026/Dec/25/pelican-brass-band · published 2026-12-25 · verified 2026-12-26 05:37 IST\n\n---\n\n**Still open (11 problems tried, not solved yet)**\n• Mainak and Array (Codeforces, first tried 65 d ago, 1 wrong try)\n  https://codeforces.com/contest/1726/problem/A\n• Stakes and Shapes (Codeforces, first tried 55 d ago, 2 wrong tries)\n  https://codeforces.com/contest/2278/problem/B\n• Reverse and Double (Codeforces, first tried 48 d ago, 2 wrong tries)\n  https://codeforces.com/contest/2280/problem/C",
+ "files": []
+}
