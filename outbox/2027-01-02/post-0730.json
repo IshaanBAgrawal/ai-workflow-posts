@@ -1,0 +1,11 @@
+{
+ "date": "2027-01-02",
+ "run": "07:30",
+ "text": "**Codeforces:** 1017 (+68 in Good Bye 2026, rank 7442) · max 1035 · newbie\nBoosts finished: every point now is real.\nLast 24 h: 5 submissions, 1 problem accepted.\n\n**Rounds in the next 7 days**\n• Sat 02 Jan 20:00 (1h30): LeetCode Biweekly Contest 199\n• Sun 03 Jan 08:00 (1h30): LeetCode Weekly Contest 535\n• Tue 05 Jan 20:05 (3h00): Hello 2027\n• Thu 07 Jan 20:05 (2h00): Codeforces Round 1145 (Div. 2) ← you enter\n\n---\n\n**Your Codeforces rating**, last 12 rounds: █▆▇▇▆▅▅▂▁▅▆█ (high 1019, now 1017) · [open the picture](https://raw.githubusercontent.com/IshaanBAgrawal/ai-workflow-posts/main/outbox/2027-01-02/rating.png)\n\n---\n\n**AI news: lesson of the day**\n\n**Write the finish line before you start: a spec with acceptance checks**\n• Write 3 lines: the goal, what must not change, and how you will know it works.\n• Turn the last line into 2-3 concrete checks, such as a command to run or a sample input with the expected output.\n• Paste the spec into Claude Code and ask it to restate the plan and the checks before editing anything.\n• After the change, run the checks yourself and read the diff against the spec.\n• Use /explain-back on anything you could not follow.\n*Why it matters to you:* On a quiet news day the best return is on your process: a clear spec keeps the 80% AI part on target and makes your 20% of reviewing and debugging quicker.\n*Try this today (5 min):* Take one small task in a practice project, write a 3-line spec with one runnable check, give it to Claude Code, and time how long the diff review takes. (Not for a Codeforces problem you are solving.)\n\n---\n\n**Spec first, then build** · [open the picture](https://raw.githubusercontent.com/IshaanBAgrawal/ai-workflow-posts/main/outbox/2027-01-02/news-pic-1.png)",
+ "files": [
+  "outbox/2027-01-02/rating.png",
+  "outbox/2027-01-02/rating.svg",
+  "outbox/2027-01-02/news-pic-1.png",
+  "outbox/2027-01-02/news-pic-1.svg"
+ ]
+}
